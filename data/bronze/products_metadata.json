@@ -1,0 +1,7 @@
+{
+    "source": "https://dummyjson.com/products?limit=100",
+    "filename": "products.json",
+    "extraction_timestamp": "2026-12-08T14:09:48.049711+00:00",
+    "record_count": 100,
+    "status": "SUCCESS"
+}
