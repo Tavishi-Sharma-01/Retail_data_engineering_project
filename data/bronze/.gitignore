@@ -1,20 +1,9 @@
 
-# Python virtual environment
 venv/
 .venv/
-
-# Python cache
 __pycache__/
 *.pyc
-
-# Environment variables and secrets
 .env
-
-# IDE files
 .vscode/
-
-# Local generated data
 data/bronze/*.json
-
-# Keep Bronze folder in Git
 !data/bronze/.gitkeep
