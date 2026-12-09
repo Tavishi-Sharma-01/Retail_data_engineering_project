@@ -1,7 +1,7 @@
 {
     "source": "https://dummyjson.com/users?limit=100",
     "filename": "users.json",
-    "extraction_timestamp": "2026-12-08T14:09:46.257526+00:00",
+    "extraction_timestamp": "2026-12-09T14:54:29.218629+00:00",
     "record_count": 100,
     "status": "SUCCESS"
 }

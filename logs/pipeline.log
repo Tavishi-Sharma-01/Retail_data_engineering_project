@@ -1,0 +1,176 @@
+2026-12-09 19:03:17,030 | INFO | User data cleaning started
+2026-12-09 19:03:17,048 | INFO | Original records received: 100
+2026-12-09 19:04:11,382 | INFO | User data cleaning started
+2026-12-09 19:04:11,388 | INFO | Original records received: 100
+2026-12-09 19:04:11,425 | INFO | Valid records: 100
+2026-12-09 19:04:11,425 | INFO | Rejected records: 0
+2026-12-09 19:04:11,425 | INFO | User data cleaning completed successfully
+2026-12-09 19:04:53,940 | INFO | User data cleaning started
+2026-12-09 19:04:53,943 | INFO | Original records received: 100
+2026-12-09 19:04:53,967 | INFO | Valid records: 100
+2026-12-09 19:04:53,967 | INFO | Rejected records: 0
+2026-12-09 19:04:53,967 | INFO | User data cleaning completed successfully
+2026-12-09 19:14:00,369 | INFO | User data cleaning started
+2026-12-09 19:14:00,373 | INFO | Original records received: 100
+2026-12-09 19:14:00,397 | INFO | Valid records: 100
+2026-12-09 19:14:00,397 | INFO | Rejected records: 0
+2026-12-09 19:14:00,398 | INFO | User data cleaning completed successfully
+2026-12-09 19:15:58,063 | INFO | User data cleaning started
+2026-12-09 19:15:58,063 | ERROR | User data cleaning failed
+Traceback (most recent call last):
+  File "C:\Users\Tavishi\retail-data-engineering-project\transformations\clean_users.py", line 19, in clean_users
+    with open(BRONZE_DIR / "users_missing_test.json", "r", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data\\bronze\\users_missing_test.json'
+2026-12-09 19:16:38,642 | INFO | User data cleaning started
+2026-12-09 19:16:38,645 | INFO | Original records received: 100
+2026-12-09 19:16:38,670 | INFO | Valid records: 100
+2026-12-09 19:16:38,670 | INFO | Rejected records: 0
+2026-12-09 19:16:38,670 | INFO | User data cleaning completed successfully
+2026-12-09 19:21:06,578 | INFO | ========== RETAIL DATA PIPELINE STARTED ==========
+2026-12-09 19:21:06,578 | INFO | Starting Bronze ingestion
+2026-12-09 19:21:08,198 | INFO | Bronze ingestion completed successfully
+2026-12-09 19:21:08,198 | INFO | Starting Silver transformation
+2026-12-09 19:21:08,198 | INFO | User data cleaning started
+2026-12-09 19:21:08,198 | INFO | Original records received: 100
+2026-12-09 19:21:08,235 | INFO | Valid records: 100
+2026-12-09 19:21:08,235 | INFO | Rejected records: 0
+2026-12-09 19:21:08,235 | INFO | User data cleaning completed successfully
+2026-12-09 19:21:08,235 | INFO | Silver transformation completed successfully
+2026-12-09 19:21:08,236 | INFO | ========== PIPELINE COMPLETED SUCCESSFULLY ==========
+2026-12-09 19:24:25,144 | INFO | ========== RETAIL DATA PIPELINE STARTED ==========
+2026-12-09 19:24:25,145 | INFO | Starting users ingestion
+2026-12-09 19:24:25,945 | INFO | Users ingestion completed
+2026-12-09 19:24:25,945 | INFO | Starting users transformation
+2026-12-09 19:24:25,945 | INFO | User data cleaning started
+2026-12-09 19:24:25,946 | INFO | Original records received: 100
+2026-12-09 19:24:25,980 | INFO | Valid records: 100
+2026-12-09 19:24:25,980 | INFO | Rejected records: 0
+2026-12-09 19:24:25,980 | INFO | User data cleaning completed successfully
+2026-12-09 19:24:25,980 | INFO | Users transformation completed
+2026-12-09 19:24:25,980 | INFO | Starting products ingestion
+2026-12-09 19:24:28,271 | INFO | Products ingestion completed
+2026-12-09 19:24:28,271 | INFO | ========== PIPELINE COMPLETED SUCCESSFULLY ==========
+2026-12-09 19:29:31,864 | INFO | ========== RETAIL DATA PIPELINE STARTED ==========
+2026-12-09 19:29:31,864 | INFO | Starting users ingestion
+2026-12-09 19:29:32,795 | INFO | Users ingestion completed
+2026-12-09 19:29:32,795 | INFO | Starting users transformation
+2026-12-09 19:29:32,795 | INFO | User data cleaning started
+2026-12-09 19:29:32,808 | INFO | Original records received: 100
+2026-12-09 19:29:32,832 | INFO | Valid records: 100
+2026-12-09 19:29:32,832 | INFO | Rejected records: 0
+2026-12-09 19:29:32,832 | INFO | User data cleaning completed successfully
+2026-12-09 19:29:32,832 | INFO | Users transformation completed
+2026-12-09 19:29:32,832 | INFO | Starting products ingestion
+2026-12-09 19:29:33,316 | ERROR | Products pipeline failed
+Traceback (most recent call last):
+  File "C:\Users\Tavishi\retail-data-engineering-project\main.py", line 35, in run_pipeline
+    extract_data("products_invalid_test", "products.json", "products")
+  File "C:\Users\Tavishi\retail-data-engineering-project\ingestion\extract_api.py", line 18, in extract_data
+    response.raise_for_status()
+  File "C:\Users\Tavishi\retail-data-engineering-project\venv\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://dummyjson.com/products_invalid_test
+2026-12-09 19:29:33,320 | WARNING | Pipeline completed with failures: ['Products']
+2026-12-09 19:38:36,734 | INFO | ========== RETAIL DATA PIPELINE STARTED ==========
+2026-12-09 19:38:36,735 | INFO | Starting users ingestion
+2026-12-09 19:38:37,636 | INFO | Users ingestion completed
+2026-12-09 19:38:37,636 | INFO | Starting users transformation
+2026-12-09 19:38:37,636 | INFO | User data cleaning started
+2026-12-09 19:38:37,647 | INFO | Original records received: 100
+2026-12-09 19:38:37,673 | INFO | Valid records: 100
+2026-12-09 19:38:37,674 | INFO | Rejected records: 0
+2026-12-09 19:38:37,674 | INFO | User data cleaning completed successfully
+2026-12-09 19:38:37,674 | INFO | Users transformation completed
+2026-12-09 19:38:37,675 | INFO | Starting products ingestion
+2026-12-09 19:38:38,549 | INFO | Products ingestion completed
+2026-12-09 19:38:38,549 | INFO | ========== PIPELINE SUMMARY ==========
+2026-12-09 19:38:38,549 | INFO | Users Pipeline: SUCCESS
+2026-12-09 19:38:38,549 | INFO | Products Pipeline: NOT_STARTED
+2026-12-09 19:38:38,549 | INFO | Successful Pipelines: 1
+2026-12-09 19:38:38,549 | INFO | Failed Pipelines: 0
+2026-12-09 19:38:38,549 | INFO | ======================================
+2026-12-09 19:40:44,220 | INFO | ========== RETAIL DATA PIPELINE STARTED ==========
+2026-12-09 19:40:44,220 | INFO | Starting users ingestion
+2026-12-09 19:40:45,032 | INFO | Users ingestion completed
+2026-12-09 19:40:45,032 | INFO | Starting users transformation
+2026-12-09 19:40:45,032 | INFO | User data cleaning started
+2026-12-09 19:40:45,050 | INFO | Original records received: 100
+2026-12-09 19:40:45,074 | INFO | Valid records: 100
+2026-12-09 19:40:45,074 | INFO | Rejected records: 0
+2026-12-09 19:40:45,074 | INFO | User data cleaning completed successfully
+2026-12-09 19:40:45,074 | INFO | Users transformation completed
+2026-12-09 19:40:45,074 | INFO | Starting products ingestion
+2026-12-09 19:40:45,905 | INFO | Products ingestion completed
+2026-12-09 19:40:45,905 | INFO | ========== PIPELINE SUMMARY ==========
+2026-12-09 19:40:45,905 | INFO | Users Pipeline: SUCCESS
+2026-12-09 19:40:45,905 | INFO | Products Pipeline: NOT_STARTED
+2026-12-09 19:40:45,905 | INFO | Successful Pipelines: 1
+2026-12-09 19:40:45,905 | INFO | Failed Pipelines: 0
+2026-12-09 19:40:45,905 | INFO | ======================================
+2026-12-09 19:42:56,961 | INFO | ========== RETAIL DATA PIPELINE STARTED ==========
+2026-12-09 19:42:56,961 | INFO | Starting users ingestion
+2026-12-09 19:42:57,874 | INFO | Users ingestion completed
+2026-12-09 19:42:57,874 | INFO | Starting users transformation
+2026-12-09 19:42:57,874 | INFO | User data cleaning started
+2026-12-09 19:42:57,884 | INFO | Original records received: 100
+2026-12-09 19:42:57,906 | INFO | Valid records: 100
+2026-12-09 19:42:57,906 | INFO | Rejected records: 0
+2026-12-09 19:42:57,906 | INFO | User data cleaning completed successfully
+2026-12-09 19:42:57,906 | INFO | Users transformation completed
+2026-12-09 19:42:57,906 | INFO | Starting products ingestion
+2026-12-09 19:42:58,789 | INFO | Products ingestion completed
+2026-12-09 19:42:58,789 | INFO | ========== PIPELINE SUMMARY ==========
+2026-12-09 19:42:58,789 | INFO | Users Pipeline: SUCCESS
+2026-12-09 19:42:58,789 | INFO | Products Pipeline: SUCCESS
+2026-12-09 19:42:58,789 | INFO | Successful Pipelines: 2
+2026-12-09 19:42:58,789 | INFO | Failed Pipelines: 0
+2026-12-09 19:42:58,789 | INFO | ======================================
+2026-12-09 20:12:27,592 | INFO | Product data cleaning started
+2026-12-09 20:12:27,603 | INFO | Original records received : 100
+2026-12-09 20:12:27,610 | ERROR | Product data cleaning failed
+Traceback (most recent call last):
+  File "C:\Users\Tavishi\retail-data-engineering-project\transformations\clean_products.py", line 31, in clean_products
+    df.rename(columns={
+    ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'rename'
+2026-12-09 20:13:53,449 | INFO | Product data cleaning started
+2026-12-09 20:13:53,452 | INFO | Original records received : 100
+2026-12-09 20:13:53,453 | ERROR | Product data cleaning failed
+Traceback (most recent call last):
+  File "C:\Users\Tavishi\retail-data-engineering-project\transformations\clean_products.py", line 31, in clean_products
+    df.rename(columns={
+    ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'rename'
+2026-12-09 20:14:29,501 | INFO | Product data cleaning started
+2026-12-09 20:14:29,503 | INFO | Original records received : 100
+2026-12-09 20:14:29,506 | INFO | Product columns standardized
+2026-12-09 20:14:29,529 | INFO | Valid products: 100
+2026-12-09 20:14:29,529 | INFO | Rejected products: 0
+2026-12-09 20:14:29,529 | INFO | Product data cleaning completed successfully
+2026-12-09 20:24:28,113 | INFO | ========== RETAIL DATA PIPELINE STARTED ==========
+2026-12-09 20:24:28,113 | INFO | Starting users ingestion
+2026-12-09 20:24:29,227 | INFO | Users ingestion completed
+2026-12-09 20:24:29,227 | INFO | Starting users transformation
+2026-12-09 20:24:29,227 | INFO | User data cleaning started
+2026-12-09 20:24:29,237 | INFO | Original records received: 100
+2026-12-09 20:24:29,259 | INFO | Valid records: 100
+2026-12-09 20:24:29,259 | INFO | Rejected records: 0
+2026-12-09 20:24:29,259 | INFO | User data cleaning completed successfully
+2026-12-09 20:24:29,259 | INFO | Users transformation completed
+2026-12-09 20:24:29,259 | INFO | Starting products ingestion
+2026-12-09 20:24:30,061 | INFO | Products ingestion completed
+2026-12-09 20:24:30,061 | INFO | Starting products transformation
+2026-12-09 20:24:30,061 | INFO | Product data cleaning started
+2026-12-09 20:24:30,072 | INFO | Original records received : 100
+2026-12-09 20:24:30,073 | INFO | Product columns standardized
+2026-12-09 20:24:30,085 | INFO | Valid products: 100
+2026-12-09 20:24:30,085 | INFO | Rejected products: 0
+2026-12-09 20:24:30,086 | INFO | Product data cleaning completed successfully
+2026-12-09 20:24:30,086 | INFO | Products transformation completed
+2026-12-09 20:24:30,086 | INFO | ========== PIPELINE SUMMARY ==========
+2026-12-09 20:24:30,086 | INFO | Users Pipeline: SUCCESS
+2026-12-09 20:24:30,086 | INFO | Products Pipeline: SUCCESS
+2026-12-09 20:24:30,086 | INFO | Successful Pipelines: 2
+2026-12-09 20:24:30,086 | INFO | Failed Pipelines: 0
+2026-12-09 20:24:30,086 | INFO | ======================================
